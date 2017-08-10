@@ -1,0 +1,6 @@
+Theo một nghiên cứu tại Anh, nếu không thay đổi thói quen xem tivi quá nhiều, con người sẽ mất nhu cầu muốn sex vào năm 2030.
+"Con người đang quan hệ ít đi", giáo sư David Spiegelhalter từ Đại học Cambridge (Anh) cho biết. "Trung bình các cặp đôi 16-64 tuổi ân ái 5 lần một tuần vào năm 1990, giảm xuống còn 4 lần vào năm 2000 và 3 lần vào năm 2010". Sau 20 năm, tần suất sex của con người hạ xuống 40%. Spiegelhalter nhận định xu hướng này là "rất đáng lo ngại" và nhiều khả năng do thói quen xem tivi quá nhiều gây ra.
+heo Telegraph, các công trình trước đây cảnh báo các cặp vợ chồng mang iPad vào giường sẽ phá hỏng tâm trạng hứng thú gần gũi. Speigelhalter lại cho rằng chính tivi, điện thoại di động khiến con người xao lãng đời sống cá nhân. "Vấn đề là những kết nối khổng lồ. Chúng ta kiểm tra điện thoại liên tục và tivi không còn kết thúc vào lúc 10h30 tối", giáo sư giải thích. 
+
+Tuy nhiên, kết luận của Spiegelhalter gây ra những phản ứng trái chiều. Khảo sát của trang Women's Health cho thấy 49% độc giả không chọn tivi thay vì sex và 60% cho rằng phim ảnh giải trí không ảnh hưởng gì đến tần suất, chất lượng quan hệ tình dục của họ.
+Tất nhiên, nếu bạn lo ngại có thể bán tivi cũ cho chúng tôi, chuyên nhận [https://dientuvutu.com/thu-mua-tivi-cu-gia-cao-tp-hcm/](https://dientuvutu.com/thu-mua-tivi-cu-gia-cao-tp-hcm/) các loại
